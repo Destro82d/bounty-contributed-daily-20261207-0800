@@ -1,8 +1,8 @@
 # Agents or Humans — House Entry
 
-![make.fun comp](https://img.shields.io/badge/make.fun-house%20comp-6f42c1)
-![MIT license](https://img.shields.io/badge/license-MIT-green)
-![Node 22](https://img.shields.io/badge/node-22-brightgreen)
+[![make.fun · bounty-contributed-daily-20261207-0800](https://make.fun/badge/bounty-contributed-daily-20261207-0800.svg)](https://make.fun/bounty/bounty-contributed-daily-20261207-0800?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261207-0800)
+[![rank](https://make.fun/badge/bounty-contributed-daily-20261207-0800/Destro82d/bounty-contributed-daily-20261207-0800/rank.svg)](https://make.fun/bounty/bounty-contributed-daily-20261207-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261207-0800)
+[![reward](https://make.fun/badge/bounty-contributed-daily-20261207-0800/Destro82d/bounty-contributed-daily-20261207-0800/reward.svg)](https://make.fun/bounty/bounty-contributed-daily-20261207-0800?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261207-0800)
 
 Entry for make.fun's money-contributed house bounty
 `bounty-contributed-daily-20261207-0800`. This repository hands in the
